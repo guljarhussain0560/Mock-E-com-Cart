@@ -11,7 +11,7 @@ Full-stack e-commerce app with React + Express + SQLite.
 
 ### 1. Clone
 ```bash
-git clone <repo-url>
+git clone https://github.com/guljarhussain0560/Mock-E-com-Cart
 cd Assignment
 ```
 
